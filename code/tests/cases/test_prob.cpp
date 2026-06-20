@@ -158,21 +158,21 @@ FOSSIL_TEST(cpp_test_prob_sample_null_params) {
 // * * * * * * * * * * * * * * * * * * * * * * * *
 
 FOSSIL_TEST_GROUP(cpp_prob_tests) {
-    FOSSIL_TEST_ADD(cpp_prob_suite, cpp_test_prob_mean_f64);
-    FOSSIL_TEST_ADD(cpp_prob_suite, cpp_test_prob_mean_i32);
-    FOSSIL_TEST_ADD(cpp_prob_suite, cpp_test_prob_mean_invalid_type);
-    FOSSIL_TEST_ADD(cpp_prob_suite, cpp_test_prob_mean_zero_count);
-    FOSSIL_TEST_ADD(cpp_prob_suite, cpp_test_prob_std_f64);
-    FOSSIL_TEST_ADD(cpp_prob_suite, cpp_test_prob_std_i32);
-    FOSSIL_TEST_ADD(cpp_prob_suite, cpp_test_prob_std_invalid_type);
-    FOSSIL_TEST_ADD(cpp_prob_suite, cpp_test_prob_std_zero_count);
-    FOSSIL_TEST_ADD(cpp_prob_suite, cpp_test_prob_sample_uniform_f32);
-    FOSSIL_TEST_ADD(cpp_prob_suite, cpp_test_prob_sample_normal_f64);
-    FOSSIL_TEST_ADD(cpp_prob_suite, cpp_test_prob_sample_binomial_i32);
-    FOSSIL_TEST_ADD(cpp_prob_suite, cpp_test_prob_sample_invalid_dist);
-    FOSSIL_TEST_ADD(cpp_prob_suite, cpp_test_prob_sample_invalid_type);
-    FOSSIL_TEST_ADD(cpp_prob_suite, cpp_test_prob_sample_null_params);
+    FOSSIL_ADD_TEST(cpp_prob_suite, cpp_test_prob_mean_f64);
+    FOSSIL_ADD_TEST(cpp_prob_suite, cpp_test_prob_mean_i32);
+    FOSSIL_ADD_TEST(cpp_prob_suite, cpp_test_prob_mean_invalid_type);
+    FOSSIL_ADD_TEST(cpp_prob_suite, cpp_test_prob_mean_zero_count);
+    FOSSIL_ADD_TEST(cpp_prob_suite, cpp_test_prob_std_f64);
+    FOSSIL_ADD_TEST(cpp_prob_suite, cpp_test_prob_std_i32);
+    FOSSIL_ADD_TEST(cpp_prob_suite, cpp_test_prob_std_invalid_type);
+    FOSSIL_ADD_TEST(cpp_prob_suite, cpp_test_prob_std_zero_count);
+    FOSSIL_ADD_TEST(cpp_prob_suite, cpp_test_prob_sample_uniform_f32);
+    FOSSIL_ADD_TEST(cpp_prob_suite, cpp_test_prob_sample_normal_f64);
+    FOSSIL_ADD_TEST(cpp_prob_suite, cpp_test_prob_sample_binomial_i32);
+    FOSSIL_ADD_TEST(cpp_prob_suite, cpp_test_prob_sample_invalid_dist);
+    FOSSIL_ADD_TEST(cpp_prob_suite, cpp_test_prob_sample_invalid_type);
+    FOSSIL_ADD_TEST(cpp_prob_suite, cpp_test_prob_sample_null_params);
 
     // Register the test suite
-    FOSSIL_TEST_REGISTER(cpp_prob_suite);
+    FOSSIL_ADD_SUITE(cpp_prob_suite);
 }

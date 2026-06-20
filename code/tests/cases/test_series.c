@@ -136,13 +136,13 @@ FOSSIL_TEST(c_test_series_rolling_mean_invalid_args) {
 // * * * * * * * * * * * * * * * * * * * * * * * *
 
 FOSSIL_TEST_GROUP(c_series_tests) {
-    FOSSIL_TEST_ADD(c_series_suite, c_test_series_cumsum_i32);
-    FOSSIL_TEST_ADD(c_series_suite, c_test_series_cumsum_f64);
-    FOSSIL_TEST_ADD(c_series_suite, c_test_series_rolling_mean_i32);
-    FOSSIL_TEST_ADD(c_series_suite, c_test_series_rolling_mean_f32);
-    FOSSIL_TEST_ADD(c_series_suite, c_test_series_cumsum_invalid_args);
-    FOSSIL_TEST_ADD(c_series_suite, c_test_series_rolling_mean_invalid_args);
+    FOSSIL_ADD_TEST(c_series_suite, c_test_series_cumsum_i32);
+    FOSSIL_ADD_TEST(c_series_suite, c_test_series_cumsum_f64);
+    FOSSIL_ADD_TEST(c_series_suite, c_test_series_rolling_mean_i32);
+    FOSSIL_ADD_TEST(c_series_suite, c_test_series_rolling_mean_f32);
+    FOSSIL_ADD_TEST(c_series_suite, c_test_series_cumsum_invalid_args);
+    FOSSIL_ADD_TEST(c_series_suite, c_test_series_rolling_mean_invalid_args);
 
     // Register the test suite
-    FOSSIL_TEST_REGISTER(c_series_suite);
+    FOSSIL_ADD_SUITE(c_series_suite);
 }

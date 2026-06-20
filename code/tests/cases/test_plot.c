@@ -120,16 +120,16 @@ FOSSIL_TEST(c_test_plot_histogram_bool) {
 // * * * * * * * * * * * * * * * * * * * * * * * *
 
 FOSSIL_TEST_GROUP(c_plot_tests) {
-    FOSSIL_TEST_ADD(c_plot_suite, c_test_plot_line_f64);
-    FOSSIL_TEST_ADD(c_plot_suite, c_test_plot_line_i32);
-    FOSSIL_TEST_ADD(c_plot_suite, c_test_plot_line_invalid_args);
-    FOSSIL_TEST_ADD(c_plot_suite, c_test_plot_histogram_f64);
-    FOSSIL_TEST_ADD(c_plot_suite, c_test_plot_histogram_i32);
-    FOSSIL_TEST_ADD(c_plot_suite, c_test_plot_histogram_invalid_args);
-    FOSSIL_TEST_ADD(c_plot_suite, c_test_plot_line_bool);
-    FOSSIL_TEST_ADD(c_plot_suite, c_test_plot_histogram_bool);
+    FOSSIL_ADD_TEST(c_plot_suite, c_test_plot_line_f64);
+    FOSSIL_ADD_TEST(c_plot_suite, c_test_plot_line_i32);
+    FOSSIL_ADD_TEST(c_plot_suite, c_test_plot_line_invalid_args);
+    FOSSIL_ADD_TEST(c_plot_suite, c_test_plot_histogram_f64);
+    FOSSIL_ADD_TEST(c_plot_suite, c_test_plot_histogram_i32);
+    FOSSIL_ADD_TEST(c_plot_suite, c_test_plot_histogram_invalid_args);
+    FOSSIL_ADD_TEST(c_plot_suite, c_test_plot_line_bool);
+    FOSSIL_ADD_TEST(c_plot_suite, c_test_plot_histogram_bool);
 
 
     // Register the test suite
-    FOSSIL_TEST_REGISTER(c_plot_suite);
+    FOSSIL_ADD_SUITE(c_plot_suite);
 }

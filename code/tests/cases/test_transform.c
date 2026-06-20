@@ -161,17 +161,17 @@ FOSSIL_TEST(c_test_transform_encode_null_args) {
 // * * * * * * * * * * * * * * * * * * * * * * * *
 
 FOSSIL_TEST_GROUP(c_transform_tests) {
-    FOSSIL_TEST_ADD(c_transform_suite, c_test_transform_scale_minmax_f64);
-    FOSSIL_TEST_ADD(c_transform_suite, c_test_transform_scale_zscore_i32);
-    FOSSIL_TEST_ADD(c_transform_suite, c_test_transform_scale_invalid_type);
-    FOSSIL_TEST_ADD(c_transform_suite, c_test_transform_scale_invalid_method);
-    FOSSIL_TEST_ADD(c_transform_suite, c_test_transform_scale_null_args);
-    FOSSIL_TEST_ADD(c_transform_suite, c_test_transform_encode_label);
-    FOSSIL_TEST_ADD(c_transform_suite, c_test_transform_encode_onehot);
-    FOSSIL_TEST_ADD(c_transform_suite, c_test_transform_encode_invalid_type);
-    FOSSIL_TEST_ADD(c_transform_suite, c_test_transform_encode_invalid_method);
-    FOSSIL_TEST_ADD(c_transform_suite, c_test_transform_encode_null_args);
+    FOSSIL_ADD_TEST(c_transform_suite, c_test_transform_scale_minmax_f64);
+    FOSSIL_ADD_TEST(c_transform_suite, c_test_transform_scale_zscore_i32);
+    FOSSIL_ADD_TEST(c_transform_suite, c_test_transform_scale_invalid_type);
+    FOSSIL_ADD_TEST(c_transform_suite, c_test_transform_scale_invalid_method);
+    FOSSIL_ADD_TEST(c_transform_suite, c_test_transform_scale_null_args);
+    FOSSIL_ADD_TEST(c_transform_suite, c_test_transform_encode_label);
+    FOSSIL_ADD_TEST(c_transform_suite, c_test_transform_encode_onehot);
+    FOSSIL_ADD_TEST(c_transform_suite, c_test_transform_encode_invalid_type);
+    FOSSIL_ADD_TEST(c_transform_suite, c_test_transform_encode_invalid_method);
+    FOSSIL_ADD_TEST(c_transform_suite, c_test_transform_encode_null_args);
 
     // Register the test suite
-    FOSSIL_TEST_REGISTER(c_transform_suite);
+    FOSSIL_ADD_SUITE(c_transform_suite);
 }

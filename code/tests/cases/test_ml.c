@@ -165,11 +165,11 @@ FOSSIL_TEST(c_test_ml_invalid_args) {
 // * * * * * * * * * * * * * * * * * * * * * * * *
 
 FOSSIL_TEST_GROUP(c_ml_tests) {
-    FOSSIL_TEST_ADD(c_ml_suite, c_test_ml_linear_regression_f64);
-    FOSSIL_TEST_ADD(c_ml_suite, c_test_ml_logistic_regression_i32);
-    FOSSIL_TEST_ADD(c_ml_suite, c_test_ml_kmeans_f32);
-    FOSSIL_TEST_ADD(c_ml_suite, c_test_ml_invalid_args);
+    FOSSIL_ADD_TEST(c_ml_suite, c_test_ml_linear_regression_f64);
+    FOSSIL_ADD_TEST(c_ml_suite, c_test_ml_logistic_regression_i32);
+    FOSSIL_ADD_TEST(c_ml_suite, c_test_ml_kmeans_f32);
+    FOSSIL_ADD_TEST(c_ml_suite, c_test_ml_invalid_args);
 
     // Register the test suite
-    FOSSIL_TEST_REGISTER(c_ml_suite);
+    FOSSIL_ADD_SUITE(c_ml_suite);
 }

@@ -163,16 +163,16 @@ FOSSIL_TEST(cpp_test_tensor_mean_f32) {
 // * * * * * * * * * * * * * * * * * * * * * * * *
 
 FOSSIL_TEST_GROUP(cpp_tensor_tests) {
-    FOSSIL_TEST_ADD(cpp_tensor_suite, cpp_test_tensor_elements);
-    FOSSIL_TEST_ADD(cpp_tensor_suite, cpp_test_tensor_minmax_i32);
-    FOSSIL_TEST_ADD(cpp_tensor_suite, cpp_test_tensor_minmax_f64);
-    FOSSIL_TEST_ADD(cpp_tensor_suite, cpp_test_tensor_minmax_u8);
-    FOSSIL_TEST_ADD(cpp_tensor_suite, cpp_test_tensor_minmax_invalid_type);
-    FOSSIL_TEST_ADD(cpp_tensor_suite, cpp_test_tensor_mean_f64);
-    FOSSIL_TEST_ADD(cpp_tensor_suite, cpp_test_tensor_mean_i32);
-    FOSSIL_TEST_ADD(cpp_tensor_suite, cpp_test_tensor_mean_invalid_args);
-    FOSSIL_TEST_ADD(cpp_tensor_suite, cpp_test_tensor_mean_f32);
+    FOSSIL_ADD_TEST(cpp_tensor_suite, cpp_test_tensor_elements);
+    FOSSIL_ADD_TEST(cpp_tensor_suite, cpp_test_tensor_minmax_i32);
+    FOSSIL_ADD_TEST(cpp_tensor_suite, cpp_test_tensor_minmax_f64);
+    FOSSIL_ADD_TEST(cpp_tensor_suite, cpp_test_tensor_minmax_u8);
+    FOSSIL_ADD_TEST(cpp_tensor_suite, cpp_test_tensor_minmax_invalid_type);
+    FOSSIL_ADD_TEST(cpp_tensor_suite, cpp_test_tensor_mean_f64);
+    FOSSIL_ADD_TEST(cpp_tensor_suite, cpp_test_tensor_mean_i32);
+    FOSSIL_ADD_TEST(cpp_tensor_suite, cpp_test_tensor_mean_invalid_args);
+    FOSSIL_ADD_TEST(cpp_tensor_suite, cpp_test_tensor_mean_f32);
 
     // Register the test suite
-    FOSSIL_TEST_REGISTER(cpp_tensor_suite);
+    FOSSIL_ADD_SUITE(cpp_tensor_suite);
 }
