@@ -17,12 +17,12 @@
  * under the License.
  *
  * Author: Michael Gene Brockus (Dreamer)
- * Date: 04/05/2014
+ * Date: 04/05/2013
  *
- * Copyright (C) 2014-2025 Fossil Logic. All rights reserved.
+ * Copyright (C) 2013-Current Fossil Logic. All rights reserved.
  * -----------------------------------------------------------------------------
  */
-#include <fossil/pizza/framework.h>
+#include <fossil/maip/framework.h>
 
 #include "fossil/data/framework.h"
 
@@ -132,15 +132,15 @@ FOSSIL_TEST(cpp_test_transform_encode_invalid_method) {
 // * * * * * * * * * * * * * * * * * * * * * * * *
 
 FOSSIL_TEST_GROUP(cpp_transform_tests) {
-    FOSSIL_TEST_ADD(cpp_transform_suite, cpp_test_transform_scale_minmax_f64);
-    FOSSIL_TEST_ADD(cpp_transform_suite, cpp_test_transform_scale_zscore_i32);
-    FOSSIL_TEST_ADD(cpp_transform_suite, cpp_test_transform_scale_invalid_type);
-    FOSSIL_TEST_ADD(cpp_transform_suite, cpp_test_transform_scale_invalid_method);
-    FOSSIL_TEST_ADD(cpp_transform_suite, cpp_test_transform_encode_label);
-    FOSSIL_TEST_ADD(cpp_transform_suite, cpp_test_transform_encode_onehot);
-    FOSSIL_TEST_ADD(cpp_transform_suite, cpp_test_transform_encode_invalid_type);
-    FOSSIL_TEST_ADD(cpp_transform_suite, cpp_test_transform_encode_invalid_method);
+    FOSSIL_ADD_TEST(cpp_transform_suite, cpp_test_transform_scale_minmax_f64);
+    FOSSIL_ADD_TEST(cpp_transform_suite, cpp_test_transform_scale_zscore_i32);
+    FOSSIL_ADD_TEST(cpp_transform_suite, cpp_test_transform_scale_invalid_type);
+    FOSSIL_ADD_TEST(cpp_transform_suite, cpp_test_transform_scale_invalid_method);
+    FOSSIL_ADD_TEST(cpp_transform_suite, cpp_test_transform_encode_label);
+    FOSSIL_ADD_TEST(cpp_transform_suite, cpp_test_transform_encode_onehot);
+    FOSSIL_ADD_TEST(cpp_transform_suite, cpp_test_transform_encode_invalid_type);
+    FOSSIL_ADD_TEST(cpp_transform_suite, cpp_test_transform_encode_invalid_method);
 
     // Register the test suite
-    FOSSIL_TEST_REGISTER(cpp_transform_suite);
+    FOSSIL_ADD_SUITE(cpp_transform_suite);
 }
